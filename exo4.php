@@ -102,8 +102,14 @@ echo("<br />");
  <strong>Résultat :</strong>
 
  <?php
-
-   // TODO
+   echo("<br/>");
+   for($i=1; $i<=3; $i++){
+    for($j=1; $j<=9; $j++){
+      $r=$i*$j;
+      echo ("$i x $j = $r<br/>");
+    }
+    echo("<br/>");
+   }
 
    ?>
 
