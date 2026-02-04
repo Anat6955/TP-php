@@ -17,7 +17,10 @@
  <br>
 
  <?php
-    // Votre code ici
+    $tab=["Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi","Dimanche"];
+    foreach($tab as $jour){
+        echo ("$jour<br/>");
+    }
     ?>
 
 
