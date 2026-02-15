@@ -43,9 +43,13 @@
  </p>
 
  <strong>Résultat :</strong>
+ <br>
 
  <?php
-    // Votre code ici
+    $tabm=["Janvier","Février","Mars","Avril","Mai","Juin","Juillet","Aout","Septembre","Octobre","Novembre","Decembre"];
+    $mois = $tabm[date("F")];
+
+    echo "Nous sommes le".date("l j"). " $mois" .date("Y").;
     ?>
 
  <h2>Exercice 3 </h2>
